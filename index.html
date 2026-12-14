@@ -54,6 +54,7 @@
   }
   .topnav a{color:#c9d6ea;text-decoration:none;margin-left:22px;font-size:.95rem;}
   .topnav a:hover{color:#fff;}
+  .topnav a.home{color:#fff;}
 
   /* ── Hero ── */
   .hero{padding:64px 0 40px;}
@@ -157,11 +158,19 @@
     .shots{grid-template-columns:1fr;}
     figure.shot.wide{grid-column:auto;}
     .install{grid-template-columns:1fr;}
-    .topnav{display:none;}
+    .topnav a:not(.home){display:none;}
+    .topnav a.home{margin-left:0;white-space:nowrap;font-size:.88rem;}
+    .topbar .wrap{gap:12px;}
+    .brand{font-size:.98rem;gap:10px;}
   }
   @media (max-width:520px){
     .features{grid-template-columns:1fr;}
     .hero h1{font-size:1.7rem;}
+  }
+  @media (max-width:400px){
+    .topbar .wrap{padding:0 14px;}
+    .brand{font-size:.92rem;}
+    .topnav a.home{font-size:.82rem;}
   }
   @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto;}}
 </style>
@@ -189,7 +198,7 @@
   <div class="wrap">
     <div class="brand"><span class="mark"></span>Sitzplan-Optimierer</div>
     <nav class="topnav">
-      <a href="https://schulsoftware-ki.github.io/">← Alle Programme</a>
+      <a class="home" href="https://schulsoftware-ki.github.io/">← Alle Programme</a>
       <a href="#funktionen">Funktionen</a>
       <a href="#einblicke">Einblicke</a>
       <a href="#installation">Installation</a>
